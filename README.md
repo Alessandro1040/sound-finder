@@ -5,6 +5,9 @@ assomiglia di più a un sample che hai selezionato, e mostra la classifica con l
 
 ![icona](assets/icon.png)
 
+**Download:** [SoundFinder.exe (Windows 64 bit)](https://github.com/Alessandro1040/sound-finder/releases/latest)
+· [tutti i file del progetto](../../archive/refs/heads/main.zip)
+
 ## Come funziona
 
 Ogni audio viene convertito in uno "spettrogramma mel" (log-mel), normalizzato e confrontato
