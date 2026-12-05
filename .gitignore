@@ -1,0 +1,22 @@
+# Build PyInstaller
+build/
+build-win/
+dist/
+dist-win/
+*.app/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dati generati in locale
+*.npz
+*.zip
